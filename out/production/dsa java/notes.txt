@@ -1,0 +1,9 @@
+import: This keyword brings in external (built-in) Java classes that are part of the Java Standard Library (JDK).
+java.util.Scanner: This is a class in the java.util package that allows us to read user input from various sources (keyboard, files, etc).
+Scanner sc = new Scanner(System.in);
+
+Scanner: You're creating an object of the Scanner class to read input.
+
+sc: This is just the variable name (you can name it anything).
+
+new Scanner(System.in): This creates a new Scanner object that reads input from the keyboard (System.in = standard input stream).

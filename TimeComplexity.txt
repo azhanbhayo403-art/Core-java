@@ -1,0 +1,18 @@
+| Time Complexity | Name              | Example                           |
+| --------------- | ----------------- | --------------------------------- |
+| O(1)            | Constant Time     | Accessing an element in an array  |
+| O(log n)        | Logarithmic Time  | Binary Search                     |
+| O(n)            | Linear Time       | Loop through an array             |
+| O(n log n)      | Linearithmic Time | Merge Sort, Quick Sort (avg case) |
+| O(n²)           | Quadratic Time    | Bubble Sort, Nested loops         |
+| O(2ⁿ)           | Exponential Time  | Recursive Fibonacci               |
+| O(n!)           | Factorial Time    | Brute-force Traveling Salesman    |
+
+
+How to Calculate Time Complexity
+--------------------------------
+1.Count operations in code (loops, function calls, etc).
+
+2.Focus on the dominant term (highest growth rate).
+
+3.Ignore constants and lower-order terms.
